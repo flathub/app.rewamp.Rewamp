@@ -51,8 +51,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/yoyofr/rewamp-app.git
-        tag: v1.3.1
-        commit: 4f17213a0ca69a446164ab092807cbe7ef64dac1
+        tag: v1.4.0
+        commit: fff310261a60e50654dff755dee2460d18b2f8d3
       - sources/pubspec.json
     modules:
       - modules/flutter-sdk-3.50.2.json
